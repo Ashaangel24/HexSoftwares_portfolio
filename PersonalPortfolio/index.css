@@ -1,0 +1,86 @@
+/* General Styles */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    color: #333;
+}
+
+.container {
+    width: 80%;
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px 0;
+}
+
+/* Header */
+header {
+    background-color: #6a5acd;
+    color: white;
+    padding: 40px 0;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5em;
+}
+
+header p {
+    font-size: 1.2em;
+}
+
+/* Sections */
+section {
+    padding: 40px 0;
+}
+
+section h2 {
+    text-align: center;
+    color: #6a5acd;
+    margin-bottom: 20px;
+}
+
+/* Skills */
+#skills ul {
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 0;
+}
+
+#skills li {
+    background-color: #ffcc00;
+    color: #333;
+    padding: 10px 20px;
+    margin: 10px;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+/* Projects & Workshops */
+.project, .workshop {
+    background-color: #e0e0ff;
+    padding: 15px 20px;
+    margin: 10px 0;
+    border-left: 5px solid #6a5acd;
+    border-radius: 5px;
+}
+
+/* Certificates */
+.certificate {
+    background-color: #ffe0b3;
+    padding: 15px 20px;
+    margin: 10px 0;
+    border-left: 5px solid #ff9900;
+    border-radius: 5px;
+}
+
+/* Footer */
+footer {
+    background-color: #6a5acd;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+}
